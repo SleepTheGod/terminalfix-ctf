@@ -2,7 +2,7 @@
 
 *A fake Cloudflare page, a pasted command, and two hours to full domain compromise — rebuilt as a runnable lab.*
 
-**Writeup by el8 silly goose**
+**Writeup by Taylor Christian Newsome**
 
 ---
 
